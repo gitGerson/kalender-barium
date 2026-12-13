@@ -33,6 +33,7 @@ export function EventCard({ event, priority = false }: Props) {
             src={event.imageUrl}
             alt={event.title}
             fill
+            unoptimized
             sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
             loading={priority ? "eager" : "lazy"}
             fetchPriority={priority ? "high" : "auto"}
